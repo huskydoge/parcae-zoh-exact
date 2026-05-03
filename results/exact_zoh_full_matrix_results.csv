@@ -1,0 +1,6 @@
+setting,tokens_b,recipe,euler_val,zoh_val,delta_val,euler_core,zoh_core,euler_core_extended,zoh_core_extended,role
+Fixed no-SD probe,0.2,fixed_no_stochastic_depth,4.1022,4.0859,-0.0163,,,,,formulation_probe
+Fixed no-SD probe,0.5,fixed_no_stochastic_depth,3.6761,3.6710,-0.0051,,,,,formulation_probe
+Paper-style probe,0.2,paper_style_stochastic_recurrence,4.2940,4.2750,-0.0190,,,,,recipe_compatibility_probe
+Paper-style probe,0.5,paper_style_stochastic_recurrence,3.6357,3.6233,-0.0124,,,,,recipe_compatibility_probe
+Paper-style long run,11.2,paper_style_stochastic_recurrence,2.9291,2.9140,-0.0151,0.1353,0.1313,0.0876,0.0911,main_completed_comparison

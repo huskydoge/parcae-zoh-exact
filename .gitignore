@@ -23,6 +23,8 @@ temporary/
 
 *.html
 *.csv
+!results/
+!results/*.csv
 *.png
 !assets/*.png
 *.svg
